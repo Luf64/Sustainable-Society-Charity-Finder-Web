@@ -3,15 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Student Volunteering and Charity Finder</title>
+  <title>Student Volunteering &amp; Charity Finder | MMU Cyberjaya</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header">
-    <h1>Student Volunteering and Charity Finder</h1>
+    <h1>Student Volunteering &amp; Charity Finder</h1>
+    <p class="tagline">Connect, Contribute, Create Change &middot; LSSW6112 FC12 Group 4</p>
     <nav>
       <a href="#home">Home</a>
-      <a href="#directory">Directory</a>
+      <a href="#directory">Directory &amp; Map</a>
       <a href="#tracker">My hours</a>
     </nav>
   </header>
@@ -19,17 +20,23 @@
   <main>
     <div data-view="home">
       <section class="card">
-        <h2>Find a place to help</h2>
+        <h2>Find a place to help around Cyberjaya</h2>
         <form id="quick">
           <label>What would you like to do?
-            <input name="q" type="search" placeholder="Try beach, tutoring or food"></label>
-          <p><button class="button">Search events</button></p>
+            <input name="q" type="search" placeholder="Try DEBRA, senior care, or donation"></label>
+          <p><button class="button">Search directory</button></p>
         </form>
       </section>
-      <h2>Coming up next</h2>
+      <h2>Featured around MMU Cyberjaya</h2>
       <div id="upcoming" class="grid"></div>
-      <section class="card"><h2>About</h2><p>We help students find volunteering and charity events, and keep a record of the hours they give.</p></section>
-      <section class="card"><h2>Contact</h2><p>Email us at <a href="mailto:you@example.com">you@example.com</a>.</p></section>
+      <section class="card">
+        <h2>About</h2>
+        <p>Centralised directory for MMU Cyberjaya students to discover local NGOs, charitable homes, and donation drives, view locations, and track volunteer hours.</p>
+      </section>
+      <section class="card">
+        <h2>Contact</h2>
+        <p>FC12 Group 4 &middot; <a href="mailto:fc12group4@mmu.edu.my">fc12group4@mmu.edu.my</a>.</p>
+      </section>
     </div>
 
     <div data-view="directory" hidden>
@@ -41,6 +48,15 @@
       </section>
       <p id="count" role="status"></p>
       <div id="results" class="grid"></div>
+      <section class="card map-card">
+        <h2 id="mapTitle">Map View</h2>
+        <iframe
+          id="mapFrame"
+          title="Location Map"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=Shaftsbury+Square+Cyberjaya&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+      </section>
     </div>
 
     <div data-view="event" hidden>
@@ -68,7 +84,7 @@
     </div>
   </main>
 
-  <footer><small>&copy; 2026</small></footer>
+  <footer><small>&copy; 2026 &middot; LSSW6112 FC12 Group 4 (MMU Cyberjaya)</small></footer>
   <script src="app.js"></script>
 </body>
 </html>
