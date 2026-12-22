@@ -4,7 +4,12 @@ const events = [
   { id: 2, title: "Weekend food bank packing", org: "Community Pantry", cause: "Food aid", area: "Kuantan city", date: "2027-01-16", hours: 4, info: "Pack groceries for local families." },
   { id: 3, title: "Primary school maths tutoring", org: "Study Buddies", cause: "Education", area: "Indera Mahkota", date: "2027-01-23", hours: 2, info: "Help pupils with homework in small groups." },
   { id: 4, title: "Animal shelter care day", org: "Paws Home", cause: "Animals", area: "Gambang", date: "2027-02-06", hours: 5, info: "Clean enclosures and walk dogs." },
-  { id: 5, title: "Riverside tree planting", org: "Green Pahang Volunteers", cause: "Environment", area: "Kuantan city", date: "2027-02-20", hours: 4, info: "Plant saplings. Wear covered shoes." }
+  { id: 5, title: "Riverside tree planting", org: "Green Pahang Volunteers", cause: "Environment", area: "Kuantan city", date: "2027-02-20", hours: 4, info: "Plant saplings. Wear covered shoes." },
+  { id: 6, title: "Kechara Soup Kitchen", type: "NGO", cause: "Food aid", area: "Klang Valley", place: "Kechara Soup Kitchen Kuala Lumpur", info: "Distributes food to homeless and low-income communities." },
+  { id: 7, title: "Food Aid Foundation", type: "Food bank", cause: "Food aid", area: "Klang Valley", place: "Food Aid Foundation Malaysia", info: "Collects, packs and distributes surplus food." },
+  { id: 8, title: "Free Tree Society", type: "NGO", cause: "Environment", area: "Klang Valley", place: "Free Tree Society Kuala Lumpur", info: "Plant nursery and tree-planting work." },
+  { id: 9, title: "Global Environment Centre", type: "NGO", cause: "Environment", area: "Klang Valley", place: "Global Environment Centre Petaling Jaya", info: "River and peat forest conservation." },
+  { id: 10, title: "Kloth Cares", type: "Donation drop-off", cause: "Donations", area: "Klang Valley", place: "Kloth Cares bin Selangor", info: "Collection bins for used clothes and fabric." }
 ];
 
 const $ = (s) => document.querySelector(s);
