@@ -1,36 +1,74 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My First Page</title>
+  <title>Student Volunteering and Charity Finder</title>
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
   <header class="site-header">
     <h1>Student Volunteering and Charity Finder</h1>
     <nav>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+      <a href="#home">Home</a>
+      <a href="#directory">Directory</a>
+      <a href="#tracker">My hours</a>
     </nav>
   </header>
 
   <main>
-    <section id="about" class="card">
-      <h2>About</h2>
-      <p>This is my starting web page.</p>
-      <a class="button" href="#contact">Get in touch</a>
-    </section>
+    <div data-view="home">
+      <section class="card">
+        <h2>Find a place to help</h2>
+        <form id="quick">
+          <label>What would you like to do?
+            <input name="q" type="search" placeholder="Try beach, tutoring or food"></label>
+          <p><button class="button">Search events</button></p>
+        </form>
+      </section>
+      <h2>Coming up next</h2>
+      <div id="upcoming" class="grid"></div>
+      <section class="card"><h2>About</h2><p>We help students find volunteering and charity events, and keep a record of the hours they give.</p></section>
+      <section class="card"><h2>Contact</h2><p>Email us at <a href="mailto:you@example.com">you@example.com</a>.</p></section>
+    </div>
 
-    <section id="contact" class="card">
-      <h2>Contact</h2>
-      <p>Email me at <a href="mailto:you@example.com">you@example.com</a>.</p>
-    </section>
+    <div data-view="directory" hidden>
+      <section class="card filters">
+        <label>Search <input id="q" type="search" placeholder="Name, organiser or place"></label>
+        <label>Cause <select id="cause"><option value="">All causes</option></select></label>
+        <label>Area <select id="area"><option value="">All areas</option></select></label>
+        <label>On or after <input id="from" type="date"></label>
+      </section>
+      <p id="count" role="status"></p>
+      <div id="results" class="grid"></div>
+    </div>
+
+    <div data-view="event" hidden>
+      <section id="detail" class="card"></section>
+    </div>
+
+    <div data-view="tracker" hidden>
+      <section class="card">
+        <p class="total" id="total"></p>
+        <label>Your goal in hours <input id="goal" type="number" min="1" value="40"></label>
+        <progress id="progress" aria-label="Progress towards goal"></progress>
+      </section>
+      <section class="card">
+        <h2>Log hours</h2>
+        <form id="log" class="filters">
+          <label>Activity <input name="activity" required></label>
+          <label>Date <input name="date" type="date" required></label>
+          <label>Hours <input name="hours" type="number" min="0.5" max="24" step="0.5" required></label>
+          <button class="button">Save hours</button>
+        </form>
+      </section>
+      <section class="card table-wrap">
+        <table><thead><tr><th>Date</th><th>Activity</th><th>Hours</th><th></th></tr></thead><tbody id="rows"></tbody></table>
+      </section>
+    </div>
   </main>
 
   <footer><small>&copy; 2026</small></footer>
+  <script src="app.js"></script>
 </body>
-
 </html>
